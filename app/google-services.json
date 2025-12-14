@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "45038886687",
+    "project_id": "mygardenapp-a3d5c",
+    "storage_bucket": "mygardenapp-a3d5c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:45038886687:android:da1464c6e9c9574b0e1a2a",
+        "android_client_info": {
+          "package_name": "com.example.mygarden"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRYLFTJdw90tGsy5w_yMoOfWuUkDww6nw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

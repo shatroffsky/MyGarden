@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".AddEditActivity">
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ім'я рослини" />
+
+    <EditText
+        android:id="@+id/etWateringAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Обсяг поливу (напр., 200 мл)" />
+
+    <EditText
+        android:id="@+id/etFrequencyDays"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Поливати кожні (кількість днів)"
+        android:inputType="number" />
+
+    <TextView
+        android:id="@+id/tvLastWateringLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Дата останнього поливу:"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnPickDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Обрати дату" />
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="16dp"
+        android:text="Зберегти" />
+
+</LinearLayout>

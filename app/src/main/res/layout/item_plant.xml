@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:layout_marginBottom="8dp"
+    android:background="@color/list_item_background">
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ім'я Рослини"
+        android:textStyle="bold"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tvWateringInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Обсяг: 200мл, Частота: раз на тиждень" />
+
+    <TextView
+        android:id="@+id/tvLastWatering"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Останній полив: 20.10.2025" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="end"> <ImageButton
+        android:id="@+id/btnWatered"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_watered"
+        android:contentDescription="Полито"
+        android:layout_marginEnd="8dp"
+        style="?android:attr/borderlessButtonStyle" /> <ImageButton
+        android:id="@+id/btnEdit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_edit"
+        android:contentDescription="Редагувати"
+        android:layout_marginEnd="8dp"
+        style="?android:attr/borderlessButtonStyle" />
+
+        <ImageButton
+            android:id="@+id/btnDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_delete"
+            android:contentDescription="Видалити"
+            style="?android:attr/borderlessButtonStyle" />
+
+    </LinearLayout>
+
+</LinearLayout>
